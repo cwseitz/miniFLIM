@@ -1,0 +1,5 @@
+setup.py
+miniFLIM.egg-info/PKG-INFO
+miniFLIM.egg-info/SOURCES.txt
+miniFLIM.egg-info/dependency_links.txt
+miniFLIM.egg-info/top_level.txt
